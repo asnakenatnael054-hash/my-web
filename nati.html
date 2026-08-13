@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CodeStart</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Arial;color:#12365f}
+nav{height:70px;display:flex;align-items:center;justify-content:space-between;
+padding:0 10%;box-shadow:0 2px 8px #aaa;background:white}
+.logo{font-size:28px;font-weight:bold}
+.links{display:flex;gap:28px;align-items:center}
+a{text-decoration:none;color:#222}
+.btn{background:#1765a5;color:white;padding:11px 20px;border-radius:25px}
+.hero{min-height:490px;padding:45px 10%;display:flex;align-items:center;
+background:linear-gradient(110deg,#d8f0ff,#dff7f5,#fff3df)}
+.content{width:52%}
+h1{font-size:50px;line-height:1.08;margin-bottom:20px}
+p{font-size:21px;line-height:1.4;color:#34434d;margin-bottom:28px}
+.cta{display:inline-block;background:#119d94;color:white;padding:15px 25px;
+border-radius:9px;font-weight:bold;box-shadow:0 4px 8px #888}
+.photo{width:48%;display:flex;justify-content:center}
+.photo img{width:100%;max-width:560px;border-radius:10px}
+@media(max-width:700px){
+nav{padding:15px;flex-direction:column;height:auto;gap:12px}
+.links{gap:12px;flex-wrap:wrap;justify-content:center}
+.hero{flex-direction:column;text-align:center;padding:40px 6%}
+.content,.photo{width:100%}
+h1{font-size:36px}
+p{font-size:18px}
+.photo{margin-top:25px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">CodeStart</div>
+<div class="links">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Tutorials</a>
+<a href="#">Projects</a>
+<a class="btn" href="#">Get Started</a>
+</div>
+</nav>
+<section class="hero">
+<div class="content">
+<h1>START YOUR CODING JOURNEY TODAY!</h1>
+<p>Learn HTML, CSS, and JavaScript with simple, hands-on tutorials designed for absolute beginners.</p>
+<button style="padding: 12px 24px; font-size: 18px; background-color:green ;">browse free course</button>
+</div>
+
+<div class="photo">
+<img src="photo_2026-08-13_14-48-32.jpg">
+</div>
+</section>
+
+</body>
+</html>
